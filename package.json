@@ -1,0 +1,22 @@
+{
+  "name": "atl-trust-list",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aggregated Trust List (ATL) for the C2PA ecosystem",
+  "packageManager": "pnpm@10.17.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "generate": "node src/run.ts",
+    "readme": "node src/run-readme.ts",
+    "validity": "node src/run-validity.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test './tests/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.9",
+    "typescript": "^7.0.2"
+  }
+}

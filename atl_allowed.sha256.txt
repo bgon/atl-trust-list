@@ -1,0 +1,554 @@
+# IPTC - Verified News Publishers
+# End-entity certificates registry built specifically for the journalism and media industry, maintained by the International Press Telecommunications Council (IPTC)
+
+# CN="AGENCE FRANCE PRESSE", O="AGENCE FRANCE PRESSE", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-10-19
+jko53/VSR3DMMb1nWmNx2+C+eh4U6CMV3BCw6tOgEVE=
+
+# CN="AGENCE FRANCE-PRESSE", O="AGENCE FRANCE-PRESSE", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-11-19
+TZvA/3fKEVVMFE+XREFyde4DurvDi1VwlTadMLaNw3w=
+
+# CN="BBC", O="British Broadcasting Corporation", EKU=id-kp-emailProtection;, expires:2025-01-30
+ukMtODX2buRe7NaZC6RNqxT9fW/FHQ5FyMEYd2fC8zg=
+
+# CN="Truepic Lens CLI in Lens CLI", O="CBC/Radio-Canada", EKU=id-kp-emailProtection;, expires:2025-05-08
+KETp1wOwsXqvZvC5OxPcIjZ0IhseiVi9SgYxNY5SpZY=
+
+# CN="Truepic Lens CLI in Lens CLI", O="CBC/Radio-Canada", EKU=id-kp-emailProtection;, expires:2025-04-30
+cMQC3YHRsAJ+VR1KWmpcq18YaZjgjUS4GfLChQ61YcI=
+
+# CN="cbc.ca", O="Canadian Broadcasting Corporation", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-05-27
+kok82neRg3mgWMAEVybxSP5DuOPX4gd28PXGdZfvQHI=
+
+# CN="Truepic Lens CLI in Deutsche Welle", O="Deutsche Welle", EKU=id-kp-emailProtection;id-kp-documentSigning;, expires:2025-12-23
+8xDTnnqtC3dr6xTv0om04uUwyYEEOQHDNxk+LDaIogo=
+
+# CN="France Televisions", O="France Televisions", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-04-17
+hnpiFlcPwkmzbGapYi4ZLpPzGRafyG2yaDCqOAckgpc=
+
+# CN="Comite International des Telecommunications de Presse", O="Comite International des Telecommunications de Presse", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-11-01
+cO8jNM5GsjXCPCh2Gh5xVGm5341A+5cmmu43LJZ5Zl0=
+
+# CN="NORSK TELEGRAMBYRÅ AS", O="NORSK TELEGRAMBYRÅ AS", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-05-08
+62sqXRY0m7NX6r/Sm/eWsYKWTDg4jFc1BK+MQDrGzaU=
+
+# CN="Raidió Teilifís Éireann", O="Raidió Teilifís Éireann", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-07-08
+WMYPV7YwwLDYKbuAjbChfTpzWfnx5e1zCbwgkhYq8N4=
+
+# CN="Truepic Lens CLI in Streaming video POC", O="Westdeutscher Rundfunk", EKU=id-kp-emailProtection;, expires:2025-07-15
+K9mtOEK4IaaomtzodP9jNUKxeWXb/VmZnYg7wCGG7r0=
+
+# CN="Westdeutscher Rundfunk", O="Westdeutscher Rundfunk", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-05-09
+032WUaVPgs52tDrZ3Kv2pb0+gZh3N65sHxssGA/OgjE=
+
+# CN="Westdeutscher Rundfunk", O="Westdeutscher Rundfunk", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-18
+jQQpHzMdElm1HctbMDx5BblKn+It/VTZeC5TuC2T0Cs=
+
+# CN="Westdeutscher Rundfunk", O="Westdeutscher Rundfunk", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-07-17
+w02ZpNwa27NqNF5bHX1fp7EHsnpfazbaxPoxj/9XA5o=
+
+# Ring - Security Cameras - End-entities
+# Root and End-entity certificates for The Ring Security Cameras.
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+l22DaHBgvUItsIhQ2QhUD3eOedQS/Bskig+DDzPHdjk=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+Htztvo6U6NUXIibueHgOL7bsb3RpDFJTvPP7jNPlS7s=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+RzNg43y0kmeq9VJ0tsi5VtwFfYrKBdl7kmFppuN+IpE=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+ePY4e/C1EZq8eARMpi9xTESchi1Pvs5CIsXORmsINN4=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+C0GwVW7HiGnMlQaG9xO3DqYN3FOcwl1r/MMK76D6GZc=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+ftai06WMamN6ODkWvgsj3WG+t/dC6kHgjTpVplAovJY=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+9q//smilYxGc06NiXYU3umdyN9L01GCsCAqnQHmHPRQ=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+7mD5NApBYItCxnLZ/rsJLq+1tZ9QWMZdzeIbPg1LNFs=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-02
+a9hcGwX5yPydr8wPGyll3xcn1GvJ4whbAGQlW0Sl5jY=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+ajQRiIqsWteaaqVksYuBQnenJZG+/vJGj/On0HWxico=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+KQl+dXDiqqpTSlNUJwB7YPCQp6bEVruyyJlLfiv/8c4=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+fCvXl1KocYIBdSb+mZX6n0flzeNylJMcwI8aOj0cVog=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+6RlZEJIxS2QsYsG8Y+J6MqLyxUkWs6xUWAeU1gU4JX0=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+jnoHkzOKhId9/46uw+ha5WU30gZPkqqXGP9GxuLBiQw=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+5DcmyaOHixFWure1+YUgUCqtCSeNR0UIRPEPD5F29sQ=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+5gmCH2+fU05mkIWzKTIlGijCPCSgSWqX0zSN7mK06p8=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+LUcgrXfko7XGBCOQ3LYXfX4Qk5fMC8mGBOCKh9dV6NQ=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-03
+AwvK4ODVDLjHZJslbSv5Ee4a4TuWMrn96LzjUbDDY7E=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+Hs20h4Fn4jTlfwKsVpIjfZmAhMywbBNCtzaJgMC7wow=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+k6MSzaaoRrELR3lkq2oov3B9+ZX5bnn99k3WVq1s/o0=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+vNaOft7A8WaENAS4bU/VT1Loa77UM4wydNSj/Qb/MKg=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+cbM0wKJFfSXyfk3TzY5eoCwLolalY1ayNKP7FNStbnU=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+Roy2GNJW+f21ivLEP0xGyePwAukBpDwHaZPi5BB0rjs=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+q6xP78a0iFC0KQqJAq6WGa/jJOVlLs/zqpt7CYQz8f4=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+QIs4S8UZMsXbZPNQNfuu5CE0ATI51sbhugtzGwsA4lI=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+FtYKnLsMbdwmedexNBl91LqGo+OqPR1Ox6clSRDi3aY=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+gSTavP/F2csJ7BwzNULcVBiKlMUOlRyJwDufoO/KXR4=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+yHBK6d61+ScmlYvUeTrc132ed42FsOSVbZKGbTb2Kgk=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+z/nYQEL0YqrPL/eBBEWDmOslQPan6Wcczu4OquKjwpI=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+Z6bQxqYqFYifUA+XjD1SymmlOWzl3Rv2CO7IjNePd+A=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+MtWK6QFXGC+49lym6/94oghYYo2vn9hGJwQDZFvc4jY=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+6NlKQs6I+qGCYHyBjL4bXLDKyq1EQZxOAwlSr2hnnuI=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+fd9+Ypkp3HA/5cZ5afM9M9i9BEIDpvbnlmPDyPBkD9Y=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+is21ZZuzEb4cex0pU9fa/9FHmfPBSuvinH5fMGVqz18=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+T9YJSikCioR3J5ygYf7ZoQKE+mQO1erzVkKsLzNTAjg=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+q1DcN0a25c4fJ+mIpvnYvs+Pb0fbzlgpmZ/9YBmuXvg=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+oKPe1b3kHqJgTRLVzLgbqfkMvoRSXFmx9D/EI2eZ35Q=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+0MbCFYnHYVvQ9IDLaVHSGS21YS4ljbfLfX989gBTKj0=
+
+# CN="Amazon.com Services LLC", O="Amazon.com Services LLC", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-08-27
+EulYU+yIRNybAJWGo7i/uUkoTTO5zrBy8oQyPgqXPHg=
+
+# CLOUT - End-entities
+# End-entity certificates used to sign C2PA manifests. Independently maintained alongside the official C2PA Trust List
+
+# CN="Globalsign TSA for CodeSign1 - R6 - 202311", O="GlobalSign nv-sa", EKU=id-kp-timeStamping;, expires:2034-12-09
+Ooh6lRteuSpe4U9su3aCN6VF0BBb8EURveJfgqkW0eg=
+
+# CN="SSL.com Timestamping Unit 2025 E1", O="SSL Corp", EKU=id-kp-timeStamping;, expires:2034-11-12
+VCr5oWqNci5mEUl4iumUwYqaruWmXLNEolSa+Wx5x4s=
+
+# CN="SSL.com C2PA TSA SUB E1", O="SSL Corporation", EKU=id-kp-timeStamping;, expires:2026-10-24
+2n4IxvQcv7pYMLZbDk3EaEFBkFcnK5ZB6V6Zs5lJ3qI=
+
+# CN="Travis Emert", O="Wacom Co., Ltd.", EKU=id-kp-emailProtection;, expires:2027-04-08
+jJgzlURh0DGoJ4KGp2YBeZZ+2+knGVXrF0h+63+md1A=
+
+# CN="DVIDS (Defense Video & Imagery Distribution System)", O="DVIDS (Defense Video & Imagery Distribution System)", EKU=id-kp-emailProtection;, expires:2027-08-26
+3U/FM9//NzTawJ3+yEKrc8Ggv6S+lNOQqEAIlwevfS4=
+
+# CN="info@blackforestlabs.ai", O="Black Forest Labs Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-11-04
+Z7Uoy0Cgz8hd1icCC5lVF/RNYn1PJdG0nHAsC8QtH4Q=
+
+# CN="svelasquez@cloudflare.com", O="Cloudflare, Inc.", EKU=id-kp-emailProtection;, expires:2027-01-21
+VhWSmuDyHR/KmG6kMRL3AADjxhguak5wTvIKRjTG+vw=
+
+# CN="c2pa@cbc.ca", O="Canadian Broadcasting Corporation", EKU=id-kp-emailProtection;, expires:2028-05-26
+LhdJm5q30bWVj8S98HyD/21+D6Qk3mAq6TGdWVh/Nvk=
+
+# CN="Encypher C2PA TSA Signer", O="Encypher Corp.", EKU=id-kp-timeStamping;, expires:2027-05-24
+5sI6SR842IlotmaJRJF/216Rtaqy0omQWy6/z2o9ztg=
+
+# CN="certificate@bytedance.com", O="Bytedance Pte. Ltd.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-08-15
+gRa2jwTcAFv4n1cvxnx+np+PqS/5dZ8te5wjFVUJf9c=
+
+# CN="certificate@byteplus.com", O="Byteplus Pte. Ltd.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2028-03-16
+zmSDl9WSNf4bqBWfcq48MjUta9svR/aWaR4UKEUGgPk=
+
+# CN="www.freetsa.org", O="Free TSA", EKU=id-kp-timeStamping;, expires:2026-03-11
+RpS+I8OlMARESxcFv+Wn9QptKhY4GU8jwPOJtovXinU=
+
+# CN="eng-leadership@runwayml.com", O="RUNWAY AI, INC.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-06-10
+hzl0xUh8HFO5moandIF/ZaK1fooeB/9yH8iz+hj/y7Y=
+
+# CN="北京火山引擎科技有限公司", O="北京火山引擎科技有限公司", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2028-04-20
+Y1RR9Rf+XQrVOdRLwLcwbV+Xi80e7OAx+Nahk0Yf7Wg=
+
+# CN="vivoTSA", O="vivo", EKU=id-kp-timeStamping;, expires:2026-12-11
+jtPOfzQN2bNmEQS387tA0F4aq1dyY3N906xqoVHlOOk=
+
+# CN="Meta Media Processing Services", O="Meta", EKU=c2pa-kp-claimSigning;, expires:2027-10-02
+ku+f+vGbq73/3+33D75b2ELrX8RfOrKmqytssnEfNOU=
+
+# CN="Automattic C2PA Signer - Photon", O="Automattic", EKU=id-kp-emailProtection;, expires:2126-09-14
+1I519D/ooOeNM4KtPm/ci0JaqDkz1YwCCZGrfSawY2U=
+
+# CN="PixVerse Content Credentials KMS Test Signer", O="PixVerse", EKU=c2pa-kp-claimSigning;id-kp-emailProtection;, expires:2027-11-30
+FjCpPypm25ftV0lku2/lUUCvaHCxk9oTWdI16XezPfo=
+
+# CN="Trufo Free Timestamp Service (Untrusted)", O="Trufo", EKU=id-kp-timeStamping;, expires:2037-11-20
+aP+a41k2VSeEVRtRQqBfTBMijsYOsl5OD3ZupE/h/IY=
+
+# CN="jane.patterson@rnz.co.nz", O="RADIO NEW ZEALAND LIMITED", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-05-13
+d297xdYkPTE3E0hePVObZeB0KeyWea7nSYhp3FhlwLk=
+
+# C2PA - Interim end-entities
+# Temporary digital certificates assigned to individual devices or software tools (the "end-entities") during the early, transitional phase of the C2PA ecosystem.
+
+# CN="CLOUDINARY INC.", O="CLOUDINARY INC.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-01-02
+SwJmKrvd0a561mMCdmrEhSGIj9tda8HjaTsTy8CCjRo=
+
+# CN="Knowbot Credit Claims", O="FRIENDS OF JUSTIN", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2024-08-28
+U2h3hfYy4GRIk7KCpu819C3nLko6A/NRn5xND2jYIng=
+
+# CN="IMATAG", O="IMATAG", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-02-22
+xXs/IWgBBAatf7AEbsXZNwgiV2zViVZFqbtqFgc0uXA=
+
+# CN="Bofu Chen", O="Numbers Co., Ltd.", EKU=id-kp-emailProtection;, expires:2025-02-26
+RYiv7AH1j4iSgkRM0m9CyFnvXPDZQbUTQW5C2RWlX7k=
+
+# CN="PIXELSTREAM, INC.", O="PIXELSTREAM, INC.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-02-15
+qskM23c5D9ZOelxRn8ZHfBPJVMPcpDmp53TAXUTGlVY=
+
+# CN="info@typeface.ai", O="Typeface Inc", EKU=id-kp-emailProtection;, expires:2025-02-24
+5Obdx/KBgUxCpnrN1FVKm8TxKCGVUeJaFN7jh09SnOA=
+
+# CN="Stuart Waite", O="Wrapt Inc", EKU=id-kp-emailProtection;, expires:2025-05-01
+opQNg+Qgg7MwDSY7PEcBCMpP5V9qJkF3BZp97MENFcQ=
+
+# CN="c2pa@monotype.com", O="Monotype Imaging Inc.", EKU=id-kp-emailProtection;, expires:2025-05-08
+r8Ozpwn+U+j6fjWGiikhChvVXhGFZuMjyxgJq2S53EM=
+
+# CN="certificate@tiktok.com", O="TikTok Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-05-15
+En07oVKGfm1psGJNDXqzHouLz3sjQ22uehYhHfLztQc=
+
+# CN="Oren Aharon + emailAddress=c2pa@hourone.ai", O="Hour One AI LTD", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2025-06-23
+ad8hM2xz531vByVp8Hovpqv78qY0zV9zrLnRTYYdxB0=
+
+# CN="Crafture B.V.", O="Crafture B.V.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-05-14
+9qobPTVKRcOkldyUHSqN47xQN/V8tWrnW15DlUEco14=
+
+# CN="Digimarc Corporation", O="Digimarc Corporation", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-08-13
+QSa4RsH9d5KTNMx0WlXh+VHj5NAhcj6tHtluLmNySdM=
+
+# CN="2024 Republican National Convention", O="2024 Republican National Convention", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-07-08
+9heOFnvHjLz/iSNA37kqvnA40LDfSnr0UnyqZUECx7w=
+
+# CN="CLOUDINARY LTD", O="CLOUDINARY LTD", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-06-07
+rAnk74zT9+yxSkgHRFbaMC7mi/FprjBvnaeFGAroSac=
+
+# CN="Connecticut Public", O="Connecticut Public Broadcasting, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-03-07
+Jcv4yjJRVoH3zT76I7PzNY4cGDsT+jKNfRwu+mDLrpA=
+
+# CN="TikBox.io Ltd", O="TikBox.io Ltd", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-07-10
+9xnJg+oMcadqQCUtdEhBAt22rBInCbqyaaK3V3jaJmc=
+
+# CN="hello@mentaport.com", O="Mentaport Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-21
+J3TPotkZdPCd2iOdX4wmkudA821oz621eT/CAT2Zasc=
+
+# CN="info@knowbots.org", O="FRIENDS OF JUSTIN", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-28
+UkQdwe7X8cO+Pj1Sb+VXxqkozHwXgC5YEqeiM42eA9w=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-14
+I7jqB0noPFAMx3l69LFaThD+G2/WVivV8N4Z6EW/NFM=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-14
+MFcAt2slSc/tA2sbjMNYRu26khsUmjqZ4xaQ+pfw4eI=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-14
+czGRID6tAPpW8H+BtsxRZ38Y1cSRqebzg+MCjpBT1f4=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-14
+OVkKb9nszYa6YpVdVfOEv481CrHaeaRnTbXM7zQC5KA=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-14
+CaJnmoY4M0Rc4VO/v/v5diZCx/JlohwsDLm9RHOG6JI=
+
+# CN="info@knowbots.org", O="FRIENDS OF JUSTIN", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-28
+xay/SRpiM24PoQ0V12PB8NmSdFt0X78ummtUmiUca7E=
+
+# CN="info@blackforestlabs.ai", O="Black Forest Labs Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-03
+XCYKS7pr8jrDLX7NeUXrldi1pAsDm6aqovGCO4iPY0Q=
+
+# CN="DVIDS", O="DVIDS", EKU=id-kp-emailProtection;, expires:2026-08-25
+QyrjnZlBhV+F2xAeNsb30KgVqD4QAQ+00rUtIfdXIzo=
+
+# CN="info@trustnxt.com", O="TrustNXT GmbH", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2025-06-27
+ONSIhEwHVB2K7a9RcPnBdcw2l+h4QHQLCA1OlSd7zFQ=
+
+# CN="Rohan Sahu", O="Contentlens.ai", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-08-24
+mfYmsZ1px3Bo+ZUvcttATyzVa9Pj8nNtHzsj99JgLwE=
+
+# CN="U.S. Department of Homeland Security", O="U.S. Department of Homeland Security", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-19
+igPZ4cQ+ElHb3Jagyp4o4LMVwkBicDWpm+oVuT9ctx0=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-10-01
+AVVAhHuItD0yCby1WTAOFQOGPwiXwsgvTVbc/vlpSK0=
+
+# CN="contact@neuralcoms.be", O="NeuralComs SRL", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-06-29
+Z2O9JqjrmFVXI61XVcNlsodMzG1466HYQVyf+BkfWD8=
+
+# CN="Stability AI Ltd", O="Stability AI Ltd", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-14
+28qM81MvRsS8Il4OhoYfzSQ1dnSIgepF9/553j2+MTc=
+
+# CN="c2pa@insys.pl", O="Insys Video Technologies Co. Sp. z o.o.", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2025-10-17
+oAhDShFP/R0lcjRXxIaZLfLd9FrSLCmBe76XCbfssjE=
+
+# CN="asusgallery@asus.com", O="ASUSTEK COMPUTER INCORPORATION", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-10-25
+lVK0M1Sn1rq0KUvDqIo8/Py5MWBpb6t/T0SWgUWyWHE=
+
+# CN="Long Tailed Leopard LLC", O="Long Tailed Leopard LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-26
+fPAhO8QbeH8RUyk2673iIIoNFor6tZi8Fsshu07ieHI=
+
+# CN="European Broadcasting Union", O="European Broadcasting Union", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2025-11-19
+vLyqdFQcIV1wOdjZvMD9rAQnvcrtOgjRRjxOF7HcyIw=
+
+# CN="ruskin@cloudflare.com", O="Cloudflare, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-12-05
+nNpc5O1HL8/fFOnrXqajqcQk7MsLIu5869yEmQWbMI0=
+
+# CN="OpenOrigins Ltd", O="OpenOrigins Ltd", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-12-21
+//zpSvpbfjXyREN1ALH6WOlHkVgKnLcz/Y5o8q78TFY=
+
+# CN="support@pixelstream.com", O="Pixelstream, Inc.", EKU=id-kp-emailProtection;, expires:2025-05-05
+ggi2sfAZeXWC78izIL2TZnWjNCFhgMPObnjwEocuW8Q=
+
+# CN="Tiffany Walling McGarrity", O="WMW PARTNERS INC.", EKU=id-kp-emailProtection;, expires:2026-01-21
+sfFo15Cq16/vO2jtGZ6kfr+X830teYHegOEhFVa7Cnk=
+
+# CN="mathieu.kervenec@trustmycontent.com", O="TrustMyContent", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-09-03
+siDy6JHjNg/KFY/7JPqLdox1HUVmXwm6jCrcmkYVe5Q=
+
+# CN="cri-engineering@wacom.com", O="Wacom Co., Ltd.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-04-05
+etjcLJ5/Vp1lEndg+2X9SZrneSraU3pMThh6xPbVRo0=
+
+# CN="support@pixelstream.com", O="Pixelstream, Inc.", EKU=id-kp-emailProtection;, expires:2026-05-06
+lgEiFCTSXQSHjHkh0Ip469AxdwF5ynowEJR2eCNOAXQ=
+
+# CN="CATOS SINGAPORE", O="Agency for Science, Technology and Research", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2026-01-09
+SWXP0nOrlUyjVWaHgU6mqkGpt86DLx5TaHCzTPdfkkw=
+
+# CN="info@typeface.ai", O="Typeface Inc", EKU=id-kp-emailProtection;, expires:2026-02-26
+OeES7dZTduy3V9evTg2br8eQgaAVyd9Stk0k0Zt8m6k=
+
+# CN="Tiffany Walling McGarity", O="Metapyxl (WMW Partners Inc)", EKU=id-kp-emailProtection;, expires:2026-02-20
+DHedgqJmhHh83ewSgDRWlVS1wPol4xvp6bDAt1q4uHI=
+
+# CN="Bofu Chen", O="Numbers Co., Ltd.", EKU=id-kp-emailProtection;, expires:2026-02-27
+Qmqbll/vGU/y4lcRc7vQBOQ/GbA1SQeTwARoWB+S+Zk=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-02-18
+1mQaz6e5QQAk7nVWnC24WqlY2BVmyp5nMdBXLLARDYM=
+
+# CN="Mondelez International, Inc.", O="Mondelez International, Inc.", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2027-03-26
+BakIlyj3xYi92lEgu1VOMwvPfg4CU+cOsSQg7inXy0M=
+
+# CN="Vidyard", O="Vidyard", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2026-03-24
+rjdgrIT/0hksWYJu9osQ/Nc5dfzxnmQm9uDuE46FLdc=
+
+# CN="David Eisenbacher", O="EZDRM, INC.", EKU=id-kp-emailProtection;, expires:2028-03-29
+K7ZpGpYx72phIXOQnA09ishaLEmYLG8qqQTT4YWgR1U=
+
+# CN="정근 신", O="DigiCAP Co.,Ltd.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-04-21
+qKyD4hw8aHXnhGS2lYOXu7dWAzmRjX3gxsLtsTjPkj4=
+
+# CN="Fastly, Inc.", O="Fastly, Inc.", EKU=id-kp-emailProtection;, expires:2035-05-07
+wlCZO8i9ExRPhT7ewFmw4yTS7BY9qy6kBXrXao2K/CE=
+
+# CN="CLOUDINARY LTD", O="CLOUDINARY LTD", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-07-08
+l/4La7n/yBcegiNWfk7lV2bnpbQc7tjUnJjnPNcXIYg=
+
+# CN="sec-c2pa-info@sony.com", O="Sony Corporation", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-05-24
+WQ/xw4Zf9c/F7uHvnG6ZcKvNhY2wyKtKb9ekCMdVOGE=
+
+# CN="Visflow LLC", O="Visflow LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-06-10
+J1J8EFLyw9rwRpe7DY1i72qPX1ZX/ezt5o/upcMDOR8=
+
+# CN="William Peiler", O="Forensic Photonics, LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2028-04-24
+vrQeCmyXKQCzLJtDESkiwKTx4CJug7X22p/YIdHYjZQ=
+
+# CN="c2pa@monotype.com", O="Monotype Imaging Inc.", EKU=id-kp-emailProtection;, expires:2026-05-08
+6qAiUnp8zqGbye9dFVBSZndKrNIavYLM4JWs2pIa09k=
+
+# CN="Capture One", O="Capture One", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-05-23
+1EWHGBXij8ENgR+ExhU7CjUSndWdMJwcIDxFOyz/3V8=
+
+# CN="content_credentials@team.dnp.co.jp", O="Dai Nippon Printing Co.,Ltd.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-07
+pYrCi6/uRCNr0ZovhsnsATc8T1BkFwtxRxCouu0gTKw=
+
+# CN="NeuralComs SRL", O="NeuralComs SRL", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-07-30
+xIOlYDv5C4kz4pU9BHAkWds1biZU4xjq5mqfNMtzghg=
+
+# CN="Nick Didlick", O="NICK DIDLICK CONSULTING INC.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-06-26
+e8kpQSTsCF2hdX+AFtRcq9cqIVtB9tB3XMCWDrByX+U=
+
+# CN="Sameer Halai", O="Wehealth Solutions PBC", EKU=id-kp-clientAuth;id-kp-emailProtection;ms-documentSigning;, expires:2026-05-16
+nKhuzN9WzZ40jVd1uivn0es3aYcQXq8wYT8L6aA3kw0=
+
+# CN="Dennis Walker", O="Camera Bits, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-07-25
+AJHzjLuj367jhNmBXnjHOoQsZIIxJp6JqqrqVFBi/kY=
+
+# CN="Cutting Room AS", O="Cutting Room AS", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2026-07-28
+zywxyUQqe/yRgrPrrA64qzsDQ4qPQNQaZmNDMn7y4R8=
+
+# CN="TikBox.io Ltd", O="TikBox.io Ltd", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-08-10
++gQl+7P/EUKI1rJaUw7jrT2NRsJsl95udld7J0x4lgg=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-11
+RBYdh5CHDzIhMLHLZRylkLUAVYy8qBImQt8WnOV1AOw=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-11
+QE18omUfLFYRwuUQTzSLCDu/q9uZQUx4qqxEFqBA5tM=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-11
+oL+hjqxxuZfKJpeKpYgFL3nkFroJUk7D7etnudfKTSw=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-11
+iLgIFpO85QuPWYydocTFsozKSIsgEA2NoiRnXWCuV2w=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-06-11
+tvmRzfxmGHO9pmknmF0ZwLdFa2d09wOtJz8byVxGk8E=
+
+# CN="Mentaport Inc.", O="Mentaport Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-09-21
+VsQkd5+gbB3rPlL1qUlIddrnlvStMMu+ec2lBxbXNyE=
+
+# CN="info@mintall.ai", O="Mintallxyz, Inc.", EKU=id-kp-emailProtection;, expires:2026-06-11
+mJ2LVRxkOi8ecmDQMSvT7q68bKMTiyETa8cWlySlZvI=
+
+# CN="team@contentlens.ai", O="Contentlens.ai", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-08-20
+kFQyhOlwiywrRn87Lmcdo/+wLwtV8YeqPPwVePvaJZs=
+
+# CN="mf_content_authenticity@sccmediaserver.com", O="The Software Construction Company, Inc.", EKU=id-kp-emailProtection;, expires:2026-08-03
+7+VC76bR6EgKk7Q6MkOu8a0V8Ji5dLiYqVnG2gIuOUo=
+
+# CN="TOPPAN Digital Inc.", O="TOPPAN Digital Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2025-12-10
+0pk8xzya3YLZiV577fJvuWFwHe/OaUQaX2gLW0B2nWA=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-08-25
+CGQgSmuEhic6yNKS7lGnXaP+JhhmqsB2HXNim39xavI=
+
+# CN="Datacolor, Inc.", O="Datacolor, Inc.", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2026-08-31
+WkhlWpHb78b3KRGegcic0YBUcvkRa9m7yJYJeUF7zkQ=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-06
+t/lrj1HIdCyTk7nlyxRO1BXmz2KybHQ5bz3KGilCDzw=
+
+# CN="Camera Bits, Inc.", O="Camera Bits, Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-09
+fR+BSWYwve1iUfLVu98t6goeREhbePJTqvSV2TR1Ork=
+
+# CN="METAPYXL", O="METAPYXL", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-10
+i2Iz6bliv+F9x6vRlx7bg3gOlSBUeSq/s5EyIGXKuRQ=
+
+# CN="IMATAG", O="IMATAG", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-03-25
+Plp3w0mauDUINdzE365bK2xg1N1wQMYTkOKMKJWGXNY=
+
+# CN="Eleven Labs Inc.", O="Eleven Labs Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-06
+T4Sx7djEb7qXcg3coH+cxD+OED6H1LL4mO5DAONBOO4=
+
+# CN="METAPYXL", O="METAPYXL", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-10
+AAT/NXAFfqMtAHO2bzqiiZXrISkX/XiL4DRIK9BgR1w=
+
+# CN="Plink Limited", O="Plink Limited", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2026-10-16
+2rCWUQ5s4xb0teKDLlDK7R04Ywrue5xDTo7aYDtbBEA=
+
+# CN="SmartFrame Technologies Ltd", O="SmartFrame Technologies Ltd", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-23
+BVvmK06R4UwsHoudo2jCcOFF9pJVM2Ba4GFQGxuWA2o=
+
+# CN="European Broadcasting Union", O="European Broadcasting Union", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2027-11-05
+tqBsf8467feTy+cIiUgwzHC4JGo8bBan4S0xmILPDnY=
+
+# CN="Ohvii Inc.", O="Ohvii Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-09-29
+9ntcQFD3W9e3/sMRPMr+Dz64HTaC6C6RWX6/3GHSYj0=
+
+# CN="Houses of the Oireachtas", O="Houses of the Oireachtas", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2028-11-17
+WAs5nHm3tGrY44oP7QdB2GIAC1c3+VPpeta1KjiQnPE=
+
+# CN="info@mintall.ai", O="Mintallxyz, Inc.", EKU=id-kp-emailProtection;, expires:2028-02-17
+Wxu9AhEjboZtgrpQEs1AiV2oUxfTul4PducLhC1hcxk=
+
+# CN="Honestli Idiotiki Kefalaiouchiki Etaireia", O="Honestli Idiotiki Kefalaiouchiki Etaireia", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-10-23
+fyxBFwzJ/edGJaCLXjzeLHt7dPiFsi1PUN+Nzhqqa7k=
+
+# CN="admin@kinetk.ai", O="KINETK, INC.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-22
+z9yqIFqLd4qtFpV0R2IhBRYtH29FFSBCdYxGLAw2Tqo=
+
+# CN="Comite International des Telecommunications de Presse", O="Comite International des Telecommunications de Presse", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-11-20
+AJb4/XnOEnlweZfpKFJ7jmxLufrtyRUaTGzd8odgdFU=
+
+# CN="Deutsche Welle (DW)", O="Deutsche Welle (DW)", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-11-29
+P+5DR1ootYAAOlfhCMxRaayBT9jjzceAir8cRUszfhU=
+
+# CN="Westdeutscher Rundfunk", O="Westdeutscher Rundfunk", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-12-10
+ymbQJcGEC7Kxlj8DAxpED+rqF5G9pooMwFACfYzRjGQ=
+
+# CN="TrustMyContent", O="TrustMyContent", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-12-03
+kYB7fl3TsHmonwKoYjB6VZX1Omg/iUds336DhHbkb/8=
+
+# CN="DISR-Documents@afp.com", O="AGENCE FRANCE-PRESSE", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-11-20
+31o8ScXXKbSUWkbIhA13M+yU/jKct6H307F/wjL8DaE=
+
+# CN="c2pa@srgssr.ch", O="SRG SSR", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-12-12
+rXiO7LGYOvPEl91AQjnn2DNpo5C0oUgLuny4BiRRvkI=
+
+# CN="CHECKHC", O="CHECKHC", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2026-12-16
+yTIpYRSR6mXEnrbCDdxThPzBtwkOyxfOSb9GdKrfn0g=
+
+# CN="zjp_pfu_c2pa@jp.ricoh.com", O="PFU Limited", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-12-06
+IojTKyebELv6EBwkekgm79I8puPt6T0LjuQK+XpgNxU=
+
+# CN="FotoWare AS", O="FotoWare AS", EKU=id-kp-emailProtection;, expires:2027-12-21
+YHL+e0gpkp93MukCOgEcnYFid9qEnps7AOj7IM9PyrI=
+
+# CN="France Televisions SA", O="France Televisions SA", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-12-25
+KOpKxbA1Zx+QpEY1ErViNQWIw8vjc4Tf+g73nOh7M3A=
+
+# CN="TOPPAN Digital Inc.", O="TOPPAN Digital Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2027-01-23
+wUdAluMMVuDvX/JSo33YUVXeCktAtURMgMjoyFIVRCU=
+
+# CN="Guide My AI LLC", O="Guide My AI LLC", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2028-02-17
++Bb5LecRgIjcl43ixoJnbsx6qaSF3OWdzQO042lj0F0=
+
+# CN="info@blackforestlabs.ai", O="Black Forest Labs Inc.", EKU=id-kp-clientAuth;id-kp-emailProtection;, expires:2026-10-04
+IX3dL3WJLWuVF/fk1KVf0Bw9Mj18dOQ/rwTCcdP94GI=
+
+# CN="Amazon Web Services, Inc.", O="Amazon Web Services, Inc.", EKU=pdfAuthenticDocumentsTrust;id-kp-documentSigning;ms-old-documentSigning;, expires:2027-02-03
+RyYhzL6X40J2Cafscri5I8kXBe+J9zTETKFGyUMAaRA=
+
+# CN="Agency for Science, Technology and Research", O="Agency for Science, Technology and Research", EKU=id-kp-emailProtection;id-kp-clientAuth;, expires:2027-01-09
+6OQnvep/5PVI5FO0+7mg82egC7kfEFT046zgFBZUNP0=

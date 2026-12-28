@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Downloaded remote trust lists
+# Keep local lists, such as trust-lists/RING.pem, tracked.
+trust-lists/C2PA-ANCHORS.pem
+trust-lists/C2PA-ITL-ALLOWED.pem
+trust-lists/C2PA-ITL-ANCHORS.pem
+trust-lists/C2PA-TSA-ANCHORS.pem
+trust-lists/CCADB-ANCHORS-SHA256.csv
+trust-lists/CLOUT-ALLOWED.pem
+trust-lists/CLOUT-ANCHORS.pem
+trust-lists/IPTC-ALLOWED.pem
+trust-lists/MOZILLA-SMIME-ANCHORS.pem
+trust-lists/SONY-ANCHORS.pem
+
+# Local-only files
+*.log
+.env
+.DS_Store
+Thumbs.db
